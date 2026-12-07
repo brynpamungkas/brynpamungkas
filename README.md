@@ -4,85 +4,89 @@
   <br />
   <a href="https://www.linkedin.com/in/bryan-pamungkas-prahara-090968336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:brianpamungkas788@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-172B45?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/brynpamungkas?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-172B45?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
   <br /><br />
-  <a href="#-about-me">About</a> · <a href="#-honors--achievements">Achievements</a> · <a href="#-experience">Experience</a> · <a href="#-featured-work">Projects</a> · <a href="#-github-analytics">Analytics</a>
+  <a href="#about">About</a> · <a href="#honors--achievements">Achievements</a> · <a href="#featured-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#github-analytics">Analytics</a>
 </div>
 
-## ⚡ About Me
+## About
 
-I'm **Bryan Pamungkas Prahara**, an Informatics Engineering undergraduate at **Institut Teknologi Bandung (ITB)**, based in Bandung, Indonesia. I enjoy turning messy data into useful insights and complex problems into practical, reusable software.
+I'm **Bryan Pamungkas Prahara**, an **Informatics Engineering undergraduate at Institut Teknologi Bandung (ITB)**, based in Bandung, West Java, Indonesia. I turn messy data into analysis-ready datasets and explore how reliable software can make complex problems easier to solve.
 
-My experience spans financial data automation at Indonesia's Ministry of Finance, national data science and machine learning competitions, and peer mentoring. I believe good engineering is as much about understanding people and problems as it is about writing code.
+My early experience spans **Python and Excel automation at Indonesia's Ministry of Finance**, national data science and machine learning competitions, and collaborative university projects. I'm building toward **data science, AI/ML, software engineering, and backend engineering**—with curiosity, careful experimentation, and continuous learning.
 
-| What I bring | What I'm building toward |
-| :--- | :--- |
-| Python-based automation and data preparation | Data Science & Analytics |
-| National machine learning competition experience | Artificial Intelligence & Machine Learning |
-| Collaborative academic software projects | Software & Backend Engineering |
-| Coordination of a mentoring team of 86 | Technical leadership & teamwork |
+**Education:** Bachelor of Engineering in Informatics Engineering, in progress · ITB · August 2025–Present
 
 **Open to:** internships, technical collaborations, and opportunities in data analytics, AI/ML, and software engineering.
 
-## 🏆 Honors & Achievements
+## Honors & Achievements
 
 | Recognition | Event / Organization | Year |
 | :--- | :--- | :---: |
-| 🥈 **2nd Place — National** | Dateraquest 2.0 · Machine Learning Competition · Institut Teknologi Sumatera | 2026 |
-| 🥉 **3rd Place — National** | ICC Campus Data Week | 2026 |
-| 🏅 **Ganesha Karsa Awardee — National** | Ganesha Karsa Award | — |
-| 🎯 **National Finalist** | Data Science Club Olympiads | 2026 |
+| **National 2nd Place** | Machine Learning Competition · Dateraquest 2.0 · Institut Teknologi Sumatera | 2026 |
+| **National 3rd Place** | ICC Campus Data Week | 2026 |
+| **National Ganesha Karsa Awardee** | Ganesha Karsa Award | — |
+| **National Finalist** | Data Science Club Olympiads | 2026 |
 
 <details>
 <summary><b>Training &amp; credentials</b></summary>
 
-- Microsoft Elevate AI Training — Azure AI Fundamentals
+- Microsoft Elevate AI Training Session — Azure AI Fundamentals
 - Microsoft AI-900T00-A — Learn AI from the Ground Up
-- Microsoft Elevate AI Training Session
 - Uji Kemahiran Bahasa Indonesia (UKBI)
+
+Microsoft entries describe training participation, not an official Microsoft certification examination pass.
 
 </details>
 
-## 🛠 Technical Toolkit
+## Featured Projects
 
-<div align="left">
-  <a href="https://github.com/brynpamungkas?tab=repositories"><img src="https://skillicons.dev/icons?i=py,cpp,git,github,latex&amp;theme=dark" alt="Python, C++, Git, GitHub, LaTeX" /></a>
-  <br />
-  <img src="https://img.shields.io/badge/Prolog-Logic_Programming-172B45?style=flat-square" alt="Prolog" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Excel-Data_Workflows-217346?style=flat-square" alt="Excel" />
-  <img src="https://img.shields.io/badge/Azure_AI-Fundamentals-0078D4?style=flat-square" alt="Azure AI Fundamentals" />
-</div>
+Selected **university course projects**, followed by applied AI work. Team projects are identified as such; descriptions do not imply sole authorship.
 
-| Area | Focus |
+| Project | What it explores | Stack |
+| :--- | :--- | :--- |
+| **[KlimPooL · IF2150 Software Engineering](https://github.com/brynpamungkas/IF2150-RPL-K02-G08)** | Team climate-action platform for campaigns, donations, and volunteering. My documented scope: campaign/project creation, admin verification, and management pages. | TypeScript · Next.js · MySQL |
+| **[UNI! · IF1221 Group Project](https://github.com/brynpamungkas/IF1221_G22_hintDropAllinstrcton)** | Team card game with classic and 2v2 tournament modes; game rules and state modeled through logic programming. | GNU Prolog |
+| **[Discrete Mathematics Paper · Source Code](https://github.com/brynpamungkas/Source-code-for-discrete-mathematics-paper)** | Delivery-route exploration with time windows, A* search, decision-tree prioritization, and visualizations. | Python · NumPy · scikit-learn · Matplotlib |
+| **[PRISMA · Applied AI](https://github.com/brynpamungkas/ICC-2026---PRISMA)** | Local question answering over BPS statistics, with ambiguity-aware clarification and validated, read-only SQL execution. | Python · FastAPI · SQLite · Next.js |
+
+<!-- Add a course project row: | **[Project · Course](https://github.com/brynpamungkas/REPOSITORY)** | Verified purpose; team context and your documented contribution. | Actual stack | -->
+
+[Explore all public repositories →](https://github.com/brynpamungkas?tab=repositories)
+
+## Technical Toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,ts,fastapi,nextjs,mysql,git,latex&amp;theme=dark" width="400" alt="Python, C++, TypeScript, FastAPI, Next.js, MySQL, Git, and LaTeX" />
+</p>
+
+Technologies used in my public coursework and projects, alongside tools from my internship. This is a working toolkit, not an expertise rating.
+
+| Area | Technologies |
 | :--- | :--- |
-| **Data Science & Analytics** | Data cleansing, preparation, exploratory analysis, visualization, workflow automation |
-| **AI & Machine Learning** | Applied machine learning, model experimentation, AI fundamentals |
-| **Software Engineering** | Reusable code, problem solving, version control, collaborative development |
-| **Backend Engineering** | Currently developing my understanding of backend architecture and reliable software systems |
+| **Programming languages** | Python · TypeScript · Prolog · C++ fundamentals |
+| **Data science & ML** | pandas · NumPy · scikit-learn · Matplotlib · seaborn · PyTorch |
+| **Software & backend** | FastAPI · Next.js · React · pytest · Vitest |
+| **Databases** | MySQL · SQLite |
+| **Development tools** | Git · GitHub · Jupyter Notebook |
+| **Scientific & data workflows** | LaTeX · Microsoft Excel · openpyxl |
 
-<!-- Add frameworks and libraries here as you gain hands-on experience. -->
+<!-- Evidence and maintenance notes: SETUP.md. Add technologies only after hands-on use. -->
 
-## 💼 Experience
-
-### Technical & Professional Journey
+## Experience
 
 | Period | Role & organization |
 | :--- | :--- |
-| Dec 2026 | **Operating Systems Exam Tutor** · HMIF ITB |
+| Dec 2026 | **Operating Systems Final Examination Tutor** · HMIF ITB |
 | Sep 2026 – Present | **Competition & Community Staff Intern** · HMIF ITB |
 | Aug – Nov 2026 | **Computational Thinking Practicum Assistant** · Comlabs-USDI ITB |
-| Aug – Oct 2026 | **Laboratory Practicum Assistant** · Basic Physics Laboratory, ITB |
 | Jul – Aug 2026 | **Data Analyst & Visualization Intern** · Directorate General of Treasury (DJPb), Ministry of Finance, Indonesia |
 | May 2026 – Present | **Artificial Intelligence Explorer** · Google Developer Groups on Campus ITB |
-| Nov 2025 – Jul 2026 | **Academic Staff** · STEI-K ITB |
 
 **Internship spotlight — DJPb, Ministry of Finance**
 
-- Developed reusable Python scripts to automate manual Excel-based data cleansing workflows.
-- Prepared payroll, return, and financial accountability report data from multiple work units for analysis.
-- Designed parameter-adjustable scripts to make recurring tasks more accessible to colleagues without programming backgrounds.
-- Collaborated with the Verification and Accounting Section to support accurate and efficient financial reporting.
+- Developed reusable Python scripts integrated with Excel workflows to automate data cleansing and reduce repetitive manual processing.
+- Prepared payroll, return, and financial accountability report data across government work units, transforming raw Excel files into analysis-ready datasets.
+- Made scripts parameter-adjustable for future staff without programming backgrounds; collaborated with the Verification and Accounting Section.
 
 <details>
 <summary><b>Leadership &amp; community involvement</b></summary>
@@ -90,43 +94,26 @@ My experience spans financial data automation at Indonesia's Ministry of Finance
 | Period | Role & organization |
 | :--- | :--- |
 | Aug – Nov 2026 | **Human Resources Associate** · Inkubator IT |
-| Jul 2026 – Present | **Peer Mentor, Grow Together Program** · ITB |
+| Aug – Oct 2026 | **Laboratory Practicum Assistant** · Basic Physics Laboratory, ITB |
+| Jul 2026 – Present | **Peer Mentor, Grow Together Program** · Directorate of Common Preparatory Program, ITB |
 | Apr 2026 – Present | **Ganesha Campus Mentoring Coordinator** · Pendamping Sebaya ITB |
 | Jan 2026 – Present | **PIC for Cases & Victim Assistance** · ITB Task Force for the Prevention and Handling of Violence |
+| Nov 2025 – Jul 2026 | **Academic Staff** · STEI-K ITB |
 
-I coordinate a mentoring team of 86 members, manage needs-based assignments, and collaborate with campus stakeholders. My support roles have taught me the value of empathy, clear communication, accountability, and confidentiality.
+- **Mentoring:** coordinated a team of **86 members**, distributed workloads, matched mentors and mentees by need, and provided peer support using Psychological First Aid principles.
+- **Victim assistance:** cross-institutional coordination, confidential assistance, referral support, and organizational collaboration. Case details remain confidential.
+- **Academic support:** analyzed academic survey data, prepared student resources, and maintained academic archives.
 
 </details>
 
-**Education:** Bachelor of Engineering, Informatics Engineering · Institut Teknologi Bandung · 2025–Present
-
-## 🚀 Featured Work
-
-A selection of academic projects, technical explorations, and learning repositories.
-
-| Project | Description | Technology |
-| :--- | :--- | :--- |
-| [IF1221 Group Project](https://github.com/brynpamungkas/IF1221_G22_hintDropAllinstrcton) | Collaborative coursework exploring logic programming. | Prolog |
-| [Discrete Mathematics Paper — Source Code](https://github.com/brynpamungkas/Source-code-for-discrete-mathematics-paper) | Computational work supporting a discrete mathematics paper. | Python |
-| [GDGoC AI Module](https://github.com/brynpamungkas/gdgoc-ai-module-1) | AI learning and experimentation through notebooks. | Jupyter Notebook |
-| [Study Journey](https://github.com/brynpamungkas/Study-Journey) | A collection of learning materials and programming practice. | Python |
-
-<!--
-ADD YOUR SEMESTER PROJECTS ABOVE THIS COMMENT.
-Copy a row and fill in the real repository, contribution, and stack:
-| [Project Name](https://github.com/brynpamungkas/REPOSITORY) | What it solves; your contribution or key result. | Actual technologies |
--->
-
-[Explore all repositories →](https://github.com/brynpamungkas?tab=repositories)
-
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
-  <img src="./assets/stats.svg" width="49%" alt="GitHub activity statistics" />
-  <img src="./assets/top-langs.svg" width="49%" alt="Most used languages in public repositories" />
+  <img src="./assets/stats.svg" width="420" alt="Public repository counts, stars and forks received, and account followers" />
+  <img src="./assets/top-langs.svg" width="420" alt="Most used languages by code bytes in public non-fork repositories" />
 </div>
 
-<sub>Cards are refreshed daily by GitHub Actions using available public GitHub data. Language distribution reflects repository code, not proficiency.</sub>
+<sub>Generated daily from GitHub's API and stored in this repository. Cards cover public, non-fork repositories owned by this account, including archives; featured team forks are not counted. Language shares measure code bytes, not proficiency. No private repository statistics are requested. [Data snapshot](./assets/metrics.json).</sub>
 
 ### Contribution Activity
 
@@ -136,7 +123,9 @@ Copy a row and fill in the real repository, contribution, and stack:
   <img src="./assets/snake-light.svg" width="100%" alt="Animated GitHub contribution snake" />
 </picture>
 
-## 🌐 Let's Connect
+<sub>The snake follows the contribution calendar available to the workflow's repository-scoped token; it is not a report of private activity.</sub>
+
+## Let's Connect
 
 I'm interested in collaborating on data-driven projects, applied AI, and software systems that solve real problems. If our interests align, feel free to reach out.
 
