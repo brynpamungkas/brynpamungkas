@@ -11,6 +11,7 @@ on:
       - 'README.md'
       - 'assets/header.svg'
       - 'assets/footer.svg'
+      - 'assets/footer-mobile.svg'
       - 'scripts/**'
       - 'tests/**'
 
@@ -100,7 +101,8 @@ jobs:
           else
             git commit -m 'chore(assets): refresh profile visuals'
             # If main advanced, a normal merge preserves the concurrent work.
-            git pull --no-rebase origin main
+            git fetch origin main
+            git merge --no-edit -m 'chore(assets): merge concurrent profile updates' FETCH_HEAD
             git push origin HEAD:main
           fi
       - name: Report component health

@@ -64,11 +64,16 @@ that cards match the saved snapshot and that the header and snakes are animated.
 ## Adding a university project
 
 1. Publish the repository and confirm that its source and README support the description.
-2. Add a row to **Featured Projects**, immediately above its hidden example comment:
+2. Add a block to **Featured Projects**, immediately above its hidden example comment:
 
    ```markdown
-   | **[Project · Course](https://github.com/brynpamungkas/REPOSITORY)** | Verified purpose; team context and your documented contribution. | Actual stack |
+   **[Project · Course](https://github.com/brynpamungkas/REPOSITORY)**<br />
+   Verified purpose; team context and your documented contribution.<br />
+   **Stack:** Actual technologies
    ```
+
+   Keep `<br />` on the first two lines for explicit Markdown line breaks.
+   Separate projects with a blank line; text blocks remain readable on phones.
 
 3. Prefer substantial course projects; keep the shortlist selective. Link a team
    repository or fork honestly, and do not imply sole ownership of team work.
@@ -133,7 +138,9 @@ consistent styling, and regression tests.
 ## Rendering dependencies
 
 Core visuals are local SVGs. The animated circuit header and motto footer retain
-the original custom identity and navy/cyan/violet palette.
+the original custom identity and navy/cyan/violet palette. `footer-mobile.svg`
+uses the same identity with three readable motto lines on viewports up to 600px;
+the original desktop footer remains unchanged.
 Contact badges use [Shields.io](https://shields.io/); the toolkit strip uses
 [Skill Icons](https://github.com/tandpfun/skill-icons) with documented icon IDs.
 These small external images have descriptive alt text and accompanying text links.

@@ -42,14 +42,23 @@ Microsoft entries describe training participation, not an official Microsoft cer
 
 Selected **university course projects**, followed by applied AI work. Team projects are identified as such; descriptions do not imply sole authorship.
 
-| Project | What it explores | Stack |
-| :--- | :--- | :--- |
-| **[KlimPooL · IF2150 Software Engineering](https://github.com/brynpamungkas/IF2150-RPL-K02-G08)** | Team climate-action platform for campaigns, donations, and volunteering. My documented scope: campaign/project creation, admin verification, and management pages. | TypeScript · Next.js · MySQL |
-| **[UNI! · IF1221 Group Project](https://github.com/brynpamungkas/IF1221_G22_hintDropAllinstrcton)** | Team card game with classic and 2v2 tournament modes; game rules and state modeled through logic programming. | GNU Prolog |
-| **[Discrete Mathematics Paper · Source Code](https://github.com/brynpamungkas/Source-code-for-discrete-mathematics-paper)** | Delivery-route exploration with time windows, A* search, decision-tree prioritization, and visualizations. | Python · NumPy · scikit-learn · Matplotlib |
-| **[PRISMA · Applied AI](https://github.com/brynpamungkas/ICC-2026---PRISMA)** | Local question answering over BPS statistics, with ambiguity-aware clarification and validated, read-only SQL execution. | Python · FastAPI · SQLite · Next.js |
+**[KlimPooL · IF2150 Software Engineering](https://github.com/brynpamungkas/IF2150-RPL-K02-G08)**<br />
+Team climate-action platform for campaigns, donations, and volunteering. My documented scope: campaign/project creation, admin verification, and management pages.<br />
+**Stack:** TypeScript · Next.js · MySQL
 
-<!-- Add a course project row: | **[Project · Course](https://github.com/brynpamungkas/REPOSITORY)** | Verified purpose; team context and your documented contribution. | Actual stack | -->
+**[UNI! · IF1221 Group Project](https://github.com/brynpamungkas/IF1221_G22_hintDropAllinstrcton)**<br />
+Team card game with classic and 2v2 tournament modes; game rules and state modeled through logic programming.<br />
+**Stack:** GNU Prolog
+
+**[Discrete Mathematics Paper · Source Code](https://github.com/brynpamungkas/Source-code-for-discrete-mathematics-paper)**<br />
+Delivery-route exploration with time windows, A* search, decision-tree prioritization, and visualizations.<br />
+**Stack:** Python · NumPy · scikit-learn · Matplotlib
+
+**[PRISMA · Applied AI](https://github.com/brynpamungkas/ICC-2026---PRISMA)**<br />
+Local question answering over BPS statistics, with ambiguity-aware clarification and validated, read-only SQL execution.<br />
+**Stack:** Python · FastAPI · SQLite · Next.js
+
+<!-- Add a project using the same three-line format: **[Name · Course](https://github.com/brynpamungkas/REPOSITORY)**, verified purpose/team contribution, then **Stack:** actual technologies. End the first two lines with <br />. -->
 
 [Explore all public repositories →](https://github.com/brynpamungkas?tab=repositories)
 
@@ -132,5 +141,8 @@ I'm interested in collaborating on data-driven projects, applied AI, and softwar
 <div align="center">
   <a href="https://www.linkedin.com/in/bryan-pamungkas-prahara-090968336/">LinkedIn</a> · <a href="mailto:brianpamungkas788@gmail.com">Email</a> · <a href="https://github.com/brynpamungkas">GitHub</a>
   <br /><br />
-  <img src="./assets/footer.svg" width="100%" alt="Debug the failure. Refine the process. Compile the success." />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg" />
+    <img src="./assets/footer.svg" width="100%" alt="Debug the failure. Refine the process. Compile the success." />
+  </picture>
 </div>
