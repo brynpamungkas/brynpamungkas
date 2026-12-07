@@ -15,6 +15,14 @@ NS = {"svg": "http://www.w3.org/2000/svg"}
 
 def validate():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    # GitHub sanitizes README heading IDs with this prefix. Plain hashes do not
+    # reliably scroll on the profile page, even when the Markdown looks correct.
+    heading_ids = {
+        "user-content-" + re.sub(r"[^\w -]", "", heading.lower()).replace(" ", "-")
+        for heading in re.findall(r"^#{1,6} (.+)$", readme, re.M)
+    }
+    for target in re.findall(r'href="#([^"]+)"', readme):
+        assert target in heading_ids, f"Broken GitHub profile navigation: #{target}"
     paths = re.findall(r'(?:src|srcset)="(\./[^"]+)"', readme)
     paths += re.findall(r"\]\((\./[^)]+)\)", readme)
     for path in paths:

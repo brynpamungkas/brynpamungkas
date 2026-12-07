@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/bryan-pamungkas-prahara-090968336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:brianpamungkas788@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-172B45?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <br /><br />
-  <a href="#about">About</a> · <a href="#honors--achievements">Achievements</a> · <a href="#featured-projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#github-analytics">Analytics</a>
+  <a href="#user-content-about">About</a> · <a href="#user-content-honors--achievements">Achievements</a> · <a href="#user-content-featured-projects">Projects</a> · <a href="#user-content-experience">Experience</a> · <a href="#user-content-github-analytics">Analytics</a>
 </div>
 
 ## About
