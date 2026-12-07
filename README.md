@@ -24,7 +24,7 @@ My early experience spans **Python and Excel automation at Indonesia's Ministry 
 | :--- | :--- | :---: |
 | **National 2nd Place** | Machine Learning Competition · Dateraquest 2.0 · Institut Teknologi Sumatera | 2026 |
 | **National 3rd Place** | ICC Campus Data Week | 2026 |
-| **National Ganesha Karsa Awardee** | Ganesha Karsa Award | — |
+| **National Ganesha Karsa Awardee** | Ganesha Karsa Award | 2026 |
 | **National Finalist** | Data Science Club Olympiads | 2026 |
 
 <details>
