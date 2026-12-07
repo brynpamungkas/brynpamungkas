@@ -1,247 +1,35 @@
-
-      <svg
-        width="360"
-        height="165"
-        viewBox="0 0 360 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #68D8FF;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #DFEAFB;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #DFEAFB;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    .progress-background { fill: #ddd; }
-    
-          
-
-          
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-    
-          
-        </style>
-
-        
-        <defs>
-          
-          
-        </defs>
-        
-
-        <rect
-          data-testid="card-bg"
-          class="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="4.5"
-          height="99%"
-          stroke="#243A55"
-          width="359"
-          fill="#0B1424"
-          stroke-opacity="1"
-        />
-
-        
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Most Used Languages</text>
-    </g>
-      </g>
-    
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-          
-    <svg data-testid="lang-items" x="25">
-      
-  
-      <mask id="rect-mask">
-          <rect x="0" y="0" width="310" height="8" fill="white" rx="5"/>
-        </mask>
-        
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="198.46"
-          height="8"
-          fill="#DA5B0B"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="198.46"
-          y="0"
-          width="71.12"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="269.58000000000004"
-          y="0"
-          width="20.62"
-          height="8"
-          fill="#3178c6"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="290.20000000000005"
-          y="0"
-          width="18.84"
-          height="8"
-          fill="#74283c"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="299.04"
-          y="0"
-          width="16.08"
-          height="8"
-          fill="#3D6117"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="305.12"
-          y="0"
-          width="14.879999999999999"
-          height="8"
-          fill="#663399"
-        />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 64.02%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 22.94%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 6.65%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#74283c" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Prolog 2.85%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3D6117" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TeX 1.96%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 1.57%
-      </text>
-    </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
-        </g>
-      </svg>
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="306" viewBox="0 0 480 306" role="img" aria-labelledby="title desc">
+<title id="title">Most used languages</title>
+<desc id="desc">Public non-fork repository language bytes; not a measure of proficiency. Jupyter Notebook: 856009 bytes, Python: 306754 bytes, TypeScript: 88930 bytes, Prolog: 38116 bytes, TeX: 26241 bytes, Other languages: 30832 bytes</desc>
+<rect x="1" y="1" width="478" height="304" rx="14" fill="#0B1424" stroke="#243A55"/>
+<path d="M26 75H454" stroke="#243A55"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="35" fill="#68D8FF" font-size="20" font-weight="700">Most used languages</text>
+<text x="26" y="57" fill="#A9BDD3" font-size="11" letter-spacing="1.1">PUBLIC REPOSITORY SNAPSHOT</text>
+<text x="26" y="99" fill="#DFEAFB" font-size="13" >Jupyter Notebook</text>
+<text x="454" y="99" fill="#A9BDD3" font-size="13" text-anchor="end">63.6%</text>
+<rect x="26" y="104" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="104" width="272.015" height="4" rx="2" fill="#68D8FF"/>
+<text x="26" y="127" fill="#DFEAFB" font-size="13" >Python</text>
+<text x="454" y="127" fill="#A9BDD3" font-size="13" text-anchor="end">22.8%</text>
+<rect x="26" y="132" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="132" width="97.478" height="4" rx="2" fill="#A78BFA"/>
+<text x="26" y="155" fill="#DFEAFB" font-size="13" >TypeScript</text>
+<text x="454" y="155" fill="#A9BDD3" font-size="13" text-anchor="end">6.6%</text>
+<rect x="26" y="160" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="160" width="28.259" height="4" rx="2" fill="#74C9BE"/>
+<text x="26" y="183" fill="#DFEAFB" font-size="13" >Prolog</text>
+<text x="454" y="183" fill="#A9BDD3" font-size="13" text-anchor="end">2.8%</text>
+<rect x="26" y="188" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="188" width="12.112" height="4" rx="2" fill="#E8C77B"/>
+<text x="26" y="211" fill="#DFEAFB" font-size="13" >TeX</text>
+<text x="454" y="211" fill="#A9BDD3" font-size="13" text-anchor="end">1.9%</text>
+<rect x="26" y="216" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="216" width="8.339" height="4" rx="2" fill="#B5C9EB"/>
+<text x="26" y="239" fill="#DFEAFB" font-size="13" >Other languages</text>
+<text x="454" y="239" fill="#A9BDD3" font-size="13" text-anchor="end">2.3%</text>
+<rect x="26" y="244" width="428" height="4" rx="2" fill="#14263D"/>
+<rect x="26" y="244" width="9.798" height="4" rx="2" fill="#8C9DB6"/>
+<text x="26" y="282" fill="#A9BDD3" font-size="12" >By code bytes · Updated 2026-12-07 UTC</text>
+</g>
+</svg>
