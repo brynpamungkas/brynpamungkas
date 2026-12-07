@@ -1,0 +1,61 @@
+name: Refresh profile visuals
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate public GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=brynpamungkas&show_icons=true&hide_rank=true&bg_color=0B1424&title_color=68D8FF&text_color=DFEAFB&icon_color=A78BFA&border_color=243A55
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate language distribution
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=brynpamungkas&layout=compact&langs_count=6&card_width=360&bg_color=0B1424&title_color=68D8FF&text_color=DFEAFB&border_color=243A55
+          path: assets/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: brynpamungkas
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#68D8FF&color_dots=#161b22,#17365D,#225C91,#318FC5,#68D8FF
+            assets/snake-light.svg?palette=github-light&color_snake=#7544C7&color_dots=#ebedf0,#d2e5fb,#9bc6f5,#569de5,#2165aa
+
+      - name: Commit updated graphics
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/stats.svg assets/top-langs.svg assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo 'No changes to profile visuals.'
+          else
+            git commit -m 'chore: refresh profile visuals'
+            git pull --rebase
+            git push
+          fi
