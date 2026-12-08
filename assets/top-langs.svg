@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="306" viewBox="0 0 480 306" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">Public non-fork repository language bytes; not a measure of proficiency. Jupyter Notebook: 856009 bytes, Python: 322125 bytes, TypeScript: 88930 bytes, Prolog: 38116 bytes, TeX: 26241 bytes, Other languages: 30832 bytes</desc>
+<desc id="desc">Public non-fork repository language bytes; not a measure of proficiency. Jupyter Notebook: 856009 bytes, Python: 322605 bytes, TypeScript: 88930 bytes, Prolog: 38116 bytes, TeX: 26241 bytes, Other languages: 30832 bytes</desc>
 <rect x="1" y="1" width="478" height="304" rx="14" fill="#0B1424" stroke="#243A55"/>
 <path d="M26 75H454" stroke="#243A55"/>
 <g font-family="Arial, Helvetica, sans-serif">
@@ -9,27 +9,27 @@
 <text x="26" y="99" fill="#DFEAFB" font-size="13" >Jupyter Notebook</text>
 <text x="454" y="99" fill="#A9BDD3" font-size="13" text-anchor="end">62.8%</text>
 <rect x="26" y="104" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="104" width="268.946" height="4" rx="2" fill="#68D8FF"/>
+<rect x="26" y="104" width="268.851" height="4" rx="2" fill="#68D8FF"/>
 <text x="26" y="127" fill="#DFEAFB" font-size="13" >Python</text>
-<text x="454" y="127" fill="#A9BDD3" font-size="13" text-anchor="end">23.6%</text>
+<text x="454" y="127" fill="#A9BDD3" font-size="13" text-anchor="end">23.7%</text>
 <rect x="26" y="132" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="132" width="101.207" height="4" rx="2" fill="#A78BFA"/>
+<rect x="26" y="132" width="101.322" height="4" rx="2" fill="#A78BFA"/>
 <text x="26" y="155" fill="#DFEAFB" font-size="13" >TypeScript</text>
 <text x="454" y="155" fill="#A9BDD3" font-size="13" text-anchor="end">6.5%</text>
 <rect x="26" y="160" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="160" width="27.941" height="4" rx="2" fill="#74C9BE"/>
+<rect x="26" y="160" width="27.931" height="4" rx="2" fill="#74C9BE"/>
 <text x="26" y="183" fill="#DFEAFB" font-size="13" >Prolog</text>
 <text x="454" y="183" fill="#A9BDD3" font-size="13" text-anchor="end">2.8%</text>
 <rect x="26" y="188" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="188" width="11.975" height="4" rx="2" fill="#E8C77B"/>
+<rect x="26" y="188" width="11.971" height="4" rx="2" fill="#E8C77B"/>
 <text x="26" y="211" fill="#DFEAFB" font-size="13" >TeX</text>
 <text x="454" y="211" fill="#A9BDD3" font-size="13" text-anchor="end">1.9%</text>
 <rect x="26" y="216" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="216" width="8.245" height="4" rx="2" fill="#B5C9EB"/>
+<rect x="26" y="216" width="8.242" height="4" rx="2" fill="#B5C9EB"/>
 <text x="26" y="239" fill="#DFEAFB" font-size="13" >Other languages</text>
 <text x="454" y="239" fill="#A9BDD3" font-size="13" text-anchor="end">2.3%</text>
 <rect x="26" y="244" width="428" height="4" rx="2" fill="#14263D"/>
-<rect x="26" y="244" width="9.687" height="4" rx="2" fill="#8C9DB6"/>
-<text x="26" y="282" fill="#A9BDD3" font-size="12" >By code bytes · Updated 2026-12-07 UTC</text>
+<rect x="26" y="244" width="9.684" height="4" rx="2" fill="#8C9DB6"/>
+<text x="26" y="282" fill="#A9BDD3" font-size="12" >By code bytes · Updated 2026-12-08 UTC</text>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 {
   "username": "brynpamungkas",
-  "updated_utc": "2026-12-07",
+  "updated_utc": "2026-12-08",
   "source": "https://docs.github.com/en/rest/repos/repos#list-repository-languages",
   "scope": "Public, non-fork repositories owned by this account, including archives.",
   "repositories": 14,
@@ -9,7 +9,7 @@
   "followers": 15,
   "language_bytes": {
     "Jupyter Notebook": 856009,
-    "Python": 322125,
+    "Python": 322605,
     "TypeScript": 88930,
     "Prolog": 38116,
     "TeX": 26241,
